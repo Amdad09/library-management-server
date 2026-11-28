@@ -1,5 +1,4 @@
 import { MongoClient, type Db } from 'mongodb';
-
 import { env } from '../config/env.js';
 
 let client: MongoClient | null = null;
